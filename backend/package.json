@@ -1,0 +1,20 @@
+{
+  "name": "retell-ai-backend",
+  "version": "1.0.0",
+  "description": "Backend for Retell AI Flow Builder",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "body-parser": "^2.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.22.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

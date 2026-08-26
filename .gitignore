@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+
+# Generated/debug artifacts
+backend/export_output*.json
+backend/debug_flow.log
+
+# Build output
+/retell-flow-builder/build/
+
+# Vercel
+.vercel/
+
+# OS
+.DS_Store

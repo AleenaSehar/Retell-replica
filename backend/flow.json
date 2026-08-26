@@ -1,0 +1,33 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "type": "start",
+      "label": "Start Node",
+      "icon": {},
+      "color": "#10b981",
+      "x": 100,
+      "y": 100,
+      "data": {
+        "title": "Start",
+        "message": "Welcome"
+      }
+    },
+    {
+      "id": "end",
+      "type": "end",
+      "label": "End Node",
+      "icon": {},
+      "color": "#ef4444",
+      "x": 100,
+      "y": 500,
+      "data": {
+        "title": "End",
+        "message": "Goodbye."
+      }
+    }
+  ],
+  "transitions": [],
+  "startNodeId": "start",
+  "globalPrompt": "you are a helpful assistant, greet warmly"
+}
